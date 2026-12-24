@@ -66,23 +66,3 @@ The script generates a three-panel figure showing feature-matched relationships
 between CV and Shannon, Simpson, and MDI, along with correlation and feature-ID
 audit tables.
 
-## Important scientific and reproducibility note
-
-These scripts are an analysis workflow, not a formally installable R package.
-Script 01 explicitly labels its transformations and composite Shannon-Simpson MDI
-as candidate/audit calculations. They have not been established by the script
-itself as reproducing the original manuscript Figure 1 values or the original MDI
-formula. Confirm the original preprocessing, CV definition, and MDI formula before
-using outputs as final manuscript values.
-
-Script 02 also requires the CV, Shannon, Simpson, and MDI columns to contain the
-final verified values. It matches rows by `Feature_ID`; do not independently sort
-metric columns before calculating correlations.
-
-## Data and licensing
-
-Do not commit unpublished, confidential, or restricted study data to a public
-repository. The `.gitignore` excludes `data.csv` and common generated outputs.
-
-No license is included. Add a license only after confirming that you have the
-right to distribute the code under the selected terms.
